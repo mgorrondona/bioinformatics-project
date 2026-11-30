@@ -2,7 +2,7 @@
 
 Which genes expressed at peak bleaching (October 2024) in *Acropora cervicornis* are associated with later survival (March 2025), independent of depth?
 
-**Status:** Final project for Bioinformatics. STAR alignment and DESeq2 are complete
+Final project for BIOL 5340 – Bioinformatics
 
 ## Repository contents
 
